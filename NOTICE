@@ -1,0 +1,17 @@
+# Third-party and license notices
+
+## Project license
+
+The project-specific entry and documentation in this repository are licensed under the GNU General Public License, version 3 only (SPDX identifier: `GPL-3.0-only`). The full license text is in the repository-root `LICENSE`. The Open Source Initiative lists GNU GPL version 3 as an approved license: <https://opensource.org/license/gpl-3.0>.
+
+For the combined repository, this project selects the GPL version 3 licensing path offered by the vendored solver. This notice does not remove, replace, or simplify the upstream notices or license terms.
+
+## Vendored component: min2phase.js
+
+- Upstream project: <https://github.com/cs0x7f/min2phase.js>
+- Upstream package version: `0.0.4`.
+- Upstream `package.json` license expression: `(MIT or GPL-3.0)`.
+- The upstream README includes both a GPLv3 notice and an MIT notice. The copyright lines are retained here as written: `Copyright (C) 2023 Shuang Chen` and `Copyright (c) 2023 Chen Shuang`.
+- `vendor/LICENSE` is the upstream GPLv3 license file and remains unchanged. `vendor/UPSTREAM-README.md` is the upstream README and remains unchanged. The root `LICENSE` is an additional byte-for-byte copy of `vendor/LICENSE` for repository-level license discovery; it does not replace the upstream file.
+
+The upstream dual-license expression and both upstream notices remain present in this repository. The root project's `GPL-3.0-only` identifier describes the chosen license for project-specific material and the combined distribution path; it does not transfer or claim the upstream authors' copyright.

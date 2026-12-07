@@ -3,6 +3,7 @@
 const fs = require("node:fs");
 const path = require("node:path");
 const min2phase = require("./vendor/min2phase.js");
+// SPDX-License-Identifier: GPL-3.0-only
 
 const INSTANCE_IDS = [
   "i001", "i002", "i003", "i004", "i005",
